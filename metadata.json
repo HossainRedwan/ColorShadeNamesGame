@@ -1,0 +1,5 @@
+{
+  "name": "ChromaLearn",
+  "description": "An accessible application to help learn and identify color shades, designed for people with minor color illiteracy, dyslexia, or color blindness.",
+  "requestFramePermissions": []
+}
